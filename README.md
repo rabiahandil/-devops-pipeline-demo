@@ -1,4 +1,6 @@
-# DevOps Pipeline Demo 10. 🚀
+# DevOps Pipeline Demo 🚀
+
+[![CI/CD](https://github.com/rabiahandil/-devops-pipeline-demo/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/rabiahandil/-devops-pipeline-demo/actions/workflows/ci-cd.yml)
 
 Bu proje, modern bir web uygulamasının **Konteynerleştirme (Docker)** ve **CI/CD (GitHub Actions)** süreçlerini uçtan uca simüle etmek amacıyla hazırlanmış bir eğitim çalışmasıdır.
 
